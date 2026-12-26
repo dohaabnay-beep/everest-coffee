@@ -91,7 +91,7 @@ a {
   display: flex;
   align-items: center;
   color: white;
-  background: #29372f url("/images/img2.jfif")  30%/cover no-repeat;
+  background: #29372f url("./images/img2.jfif")  30%/cover no-repeat;
   background-position:top;
 }
 
@@ -307,15 +307,15 @@ h2 {
 }
 
 .menu-coffee .menu-image {
-  background-image: url("/images/img5.jfif");
+  background-image: url("./images/img5.jfif");
 }
 
 .menu-breakfast .menu-image {
-  background-image: url("/images/img4.jfif");
+  background-image: url("./images/img4.jfif");
 }
 
 .menu-msemen .menu-image {
-  background-image: url("/images/img3.jfif");
+  background-image: url("./images/img3.jfif");
 }
 
 .menu-info {
@@ -358,7 +358,7 @@ h2 {
   text-align: center;
   position: relative;
   color: white;
-  background: #27382f url("/images/img1.jfif") center/cover no-repeat;
+  background: #27382f url("./images/img1.jfif") center/cover no-repeat;
 }
 
 .quote-overlay {
